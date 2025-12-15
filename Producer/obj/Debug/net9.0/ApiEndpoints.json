@@ -1,0 +1,30 @@
+[
+  {
+    "ContainingType": "Producer.Minimal_APIs.SendMessage\u002B\u003C\u003Ec",
+    "Method": "\u003CMapSendMessageEndpoint\u003Eb__0_0",
+    "RelativePath": "sendmessage",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "message",
+        "Type": "Shared.Message.MessageDemo",
+        "IsRequired": true
+      },
+      {
+        "Name": "bindingKey",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "SendMessage"
+  }
+]

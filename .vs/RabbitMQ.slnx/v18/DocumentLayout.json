@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9296F32-E7CE-95B9-4BD3-3C09F3744CF7}|ConsumerApp\\ConsumerApp.csproj|e:\\.net backend\\c# projects\\rabbitmq\\consumerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9296F32-E7CE-95B9-4BD3-3C09F3744CF7}|ConsumerApp\\ConsumerApp.csproj|solutionrelative:consumerapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A6692E2-6BE9-4F1C-9F6A-F7D5AD380474}|ConsumerApp2\\ConsumerApp2.csproj|e:\\.net backend\\c# projects\\rabbitmq\\consumerapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A6692E2-6BE9-4F1C-9F6A-F7D5AD380474}|ConsumerApp2\\ConsumerApp2.csproj|solutionrelative:consumerapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A14C25A-D538-B96B-5201-7C15673AB28D}|Producer\\Producer.csproj|e:\\.net backend\\c# projects\\rabbitmq\\producer\\services\\rabbitmqservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A14C25A-D538-B96B-5201-7C15673AB28D}|Producer\\Producer.csproj|solutionrelative:producer\\services\\rabbitmqservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|e:\\.net backend\\c# projects\\rabbitmq\\shared\\configuration\\rabbitmqsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F72E50-B86A-48A6-4252-6FDC98C636E8}|Shared\\Shared.csproj|solutionrelative:shared\\configuration\\rabbitmqsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\ConsumerApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsumerApp\\Program.cs",
+              "ToolTip": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\ConsumerApp\\Program.cs",
+              "RelativeToolTip": "ConsumerApp\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:05:01.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RabbitMQSetting.cs",
+              "DocumentMoniker": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\Shared\\Configuration\\RabbitMQSetting.cs",
+              "RelativeDocumentMoniker": "Shared\\Configuration\\RabbitMQSetting.cs",
+              "ToolTip": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\Shared\\Configuration\\RabbitMQSetting.cs",
+              "RelativeToolTip": "Shared\\Configuration\\RabbitMQSetting.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:36:10.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\ConsumerApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsumerApp2\\Program.cs",
+              "ToolTip": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\ConsumerApp2\\Program.cs",
+              "RelativeToolTip": "ConsumerApp2\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:15:20.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RabbitMQServices.cs",
+              "DocumentMoniker": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\Producer\\Services\\RabbitMQServices.cs",
+              "RelativeDocumentMoniker": "Producer\\Services\\RabbitMQServices.cs",
+              "ToolTip": "E:\\.Net BackEnd\\C# Projects\\RabbitMQ\\Producer\\Services\\RabbitMQServices.cs",
+              "RelativeToolTip": "Producer\\Services\\RabbitMQServices.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCAAAACWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:12:25.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

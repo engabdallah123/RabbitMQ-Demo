@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ConsumerApp\\ConsumerApp.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ConsumerApp2\\ConsumerApp2.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Producer\\Producer.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
